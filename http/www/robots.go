@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"text/template"
 
-	"github.com/aaronland/go-http/v4/slog"
+	"github.com/aaronland/go-http/v5/slog"
 )
 
 // RobotsHandlerOptions  defines configuration options for the `RobotsHandler` method.

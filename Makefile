@@ -83,3 +83,6 @@ os-local-server:
 	go run -tags $(GOTAGS_OPENSEARCH) -mod $(GOMOD) ./cmd/wof-spelunker-httpd/main.go \
 		-server-uri http://localhost:8080 \
 		-spelunker-uri '$(OS_SPELUNKER_URI)'
+
+bump-http:
+	find . -name '*.go' | xargs perl -i -p -e 's/github.com\/aaronland\/go-http\/$(OLD)/github.com\/aaronland\/go-http\/$(NEW)/g'

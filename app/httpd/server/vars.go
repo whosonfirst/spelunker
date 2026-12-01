@@ -4,7 +4,7 @@ import (
 	html_template "html/template"
 	"sync"
 
-	"github.com/aaronland/go-http/v4/auth"
+	"github.com/aaronland/go-http/v5/auth"
 	"github.com/rs/cors"
 	"github.com/whosonfirst/go-whosonfirst/v4/derivatives"
 	"github.com/whosonfirst/spelunker/v2"

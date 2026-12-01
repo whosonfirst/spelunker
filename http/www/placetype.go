@@ -5,8 +5,8 @@ import (
 	"html/template"
 	"net/http"
 
-	"github.com/aaronland/go-http/v4/auth"
-	"github.com/aaronland/go-http/v4/slog"
+	"github.com/aaronland/go-http/v5/auth"
+	"github.com/aaronland/go-http/v5/slog"
 	"github.com/aaronland/go-pagination"
 	"github.com/whosonfirst/go-whosonfirst/v4/placetypes"
 	"github.com/whosonfirst/go-whosonfirst/v4/spr"

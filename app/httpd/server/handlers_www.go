@@ -6,8 +6,8 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/aaronland/go-http-maps/v2"
-	opensearch_http "github.com/aaronland/go-http/v4/opensearch" // as in the browser search widget not the document store
+	"github.com/aaronland/go-http/v5/maps"
+	opensearch_http "github.com/aaronland/go-http/v5/opensearch" // as in the browser search widget not the document store
 	"github.com/whosonfirst/spelunker/v2/http/templates/javascript"
 	"github.com/whosonfirst/spelunker/v2/http/templates/text"
 	"github.com/whosonfirst/spelunker/v2/http/www"

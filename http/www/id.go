@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/aaronland/go-http/v4/auth"
-	"github.com/aaronland/go-http/v4/slog"
+	"github.com/aaronland/go-http/v5/auth"
+	"github.com/aaronland/go-http/v5/slog"
 	"github.com/tidwall/gjson"
 	wof_http "github.com/whosonfirst/go-whosonfirst/v4/http"
 	"github.com/whosonfirst/go-whosonfirst/v4/placetypes"

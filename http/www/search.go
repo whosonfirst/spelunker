@@ -7,9 +7,9 @@ import (
 	"regexp"
 	"strconv"
 
-	"github.com/aaronland/go-http/v4/auth"
-	"github.com/aaronland/go-http/v4/sanitize"
-	"github.com/aaronland/go-http/v4/slog"
+	"github.com/aaronland/go-http/v5/auth"
+	"github.com/aaronland/go-http/v5/sanitize"
+	"github.com/aaronland/go-http/v5/slog"
 	"github.com/aaronland/go-pagination"
 	"github.com/whosonfirst/go-whosonfirst/v4/spr"
 	"github.com/whosonfirst/go-whosonfirst/v4/uri"

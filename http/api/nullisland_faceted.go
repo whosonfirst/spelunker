@@ -5,9 +5,9 @@ import (
 	"net/http"
 
 	// TBD
-	// "github.com/aaronland/go-http/v4/auth"
+	// "github.com/aaronland/go-http/v5/auth"
 
-	"github.com/aaronland/go-http/v4/slog"
+	"github.com/aaronland/go-http/v5/slog"
 	"github.com/whosonfirst/spelunker/v2"
 	sp_http "github.com/whosonfirst/spelunker/v2/http"
 )

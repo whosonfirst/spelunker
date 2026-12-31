@@ -2,6 +2,10 @@
 
 Go package providing a web application, command line tools and a common interface for querying (or "spelunking") an index Who's On First data.
 
+## Deprecation notice
+
+This package has been deprecated and will no longer be updated. Its functionality has been merged in to the [whosonfirst/go-whosonfirst/v5](https://github.com/whosonfirst/go-whosonfirst/blob/main/docs/SPELUNKER.md) package.
+
 ## tl;dr
 
 ![](docs/images/wof-spelunker-montreal.png)
